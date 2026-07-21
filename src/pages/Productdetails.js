@@ -1,6 +1,6 @@
 import Navbar from "../components/navbar"
 import Footer from "../components/footer"
-import { useParams,useNavigate } from "react-router-dom"
+import { useParams } from "react-router-dom"
 import { useState, useEffect } from "react"
 import axios from "axios"
 
