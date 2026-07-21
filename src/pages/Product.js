@@ -12,7 +12,7 @@ function Products()
 
     useEffect(()=>{
 
-        axios.get("http://localhost:5000/products")
+        axios.get("https://mazoo-backend-1.onrender.com/products")
 
         .then((res)=>{
 

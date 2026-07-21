@@ -11,7 +11,7 @@ function Productdetails() {
     const [product, setproduct] = useState(null);
 
      useEffect(() => {
-    axios.get(`http://localhost:5000/products/${id}`).then((res) => {
+    axios.get(`https://mazoo-backend-1.onrender.com/products/${id}`).then((res) => {
       setproduct(res.data);
     });
   }, [id]);
