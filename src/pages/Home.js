@@ -15,7 +15,7 @@ function Home()
 {/* Sale Image */}
              <div>
 
-             <img src={Saleimage} alt="saleimage" className="h-96 w-full"></img>
+             <img src={Saleimage} alt="sale banner" className="h-96 w-full"></img>
 
              </div>
 
@@ -23,7 +23,7 @@ function Home()
 
              <Front/>
 
-             <img src={Gold} alt="gold image" className="mt-10"></img>
+             <img src={Gold} alt="Gold Jewelry Collection" className="mt-10"></img>
 
 
              <Footer/>
